@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- para adicionar os Icones -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   
+   <link rel="shortcut icon" href="Favicon/favicon.ico" type="image/x-icon">   
+   <title>Cardapio - Landing Page</title>
+   <link rel="stylesheet" href="style/style.css">
+   <script src="dist/script.js" defer></script>
+   <!-- Para o JQUERY -->
+   <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+</head>
+<body>
+   <header>
+      <nav id="navbar">
+         <i class="fa-solid fa-burger" id="nav_logo">Food</i>
+
+         <ul id="list_nav">
+            <li class="nav-item active">
+               <a href="#home">Inicio</a>
+            </li>
+            <li class="nav-item">
+               <a href="#menu">Cardapio</a>
+            </li>
+            <li class="nav-item">
+               <a href="#testmonials">Avaliacoes</a>
+            </li>
+         </ul>
+
+         <button class="btn-default">Peca aqui</button>
+
+         <button id="mobile_btn">
+            <i class="fa-solid fa-bars"></i>
+         </button>
+      </nav>
+
+      <div id="mobile_menu">
+         <ul class="mobile_nav_list">
+            <li class="nav-item"><a href="#home">Inicio</a></li>
+            <li class="nav-item"><a href="#menu">Cardapio</a></li>
+            <li class="nav-item"><a href="#testmonials">Avaliacoes</a></li>
+         </ul>
+         <button class="btn-default">Peca aqui</button>
+      </div>
+   </header>
+
+   <main id="content">
+      <!-- Para construir forma -->
+      <div class="shape"></div>
+
+      <section id="home">
+         <div id="cta">
+            <h1 class="title">
+               O sabor vai até 
+               <span>você</span>
+            </h1>
+
+            <div class="description">
+               Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vero sint, doloremque ea, repellendus quam, temporibus error corrupti officia quod deserunt maiores? Voluptatum quam dicta deleniti nostrum aut? Corrupti, tempora debitis.
+            </div>
+
+            <div id="cta_buttons">
+               <a href="#" class="btn-default">
+                  Ver cardápio
+               </a>
+
+               <a href="tel:+244900000" id="phone_buttons">
+                  <button class="btn-default">
+                     <i class="fa-solid fa-phone"></i>
+                  </button>
+                  (+244) 930000500
+               </a>
+            </div>
+
+            <div class="social-media-buttons">
+               <a href="#">
+                  <i class="fa-brands fa-whatsapp"></i>
+               </a>
+
+               <a href="#">
+                  <i class="fa-brands fa-instagram"></i>
+               </a>
+
+               <a href="#">
+                  <i class="fa-brands fa-facebook"></i>
+               </a>
+            </div>
+
+         </div>
+
+         <div id="banner">
+            <img src="imgs/burguer-home.jpg" alt="Burguer image">
+         </div>
+      </section>
+
+      <section id="menu">
+         <h2 class="section-title">Cardápio</h2>
+         <h3 class="section-subtitle">Nossos pratos especiais</h3>
+
+         <div class="dishes">
+            <div class="dish">
+               <div class="dish-heart">
+                  <i class="fa-solid fa-heart"></i>
+               </div>
+               <img src="imgs/hamburguer.jpg" class="dish-image" alt="">
+   
+               <h3 class="dish-title">
+                  Lorem Ipsum
+               </h3>
+   
+               <span class="dish-description">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+               </span>
+               <div class="dish-rate">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  <span>(+244)</span>
+               </div>
+   
+               <div class="dish-price">
+                  <h4>2000,00kz</h4>
+                  <button class="btn-default"><i class="fa-solid fa-basket-shopping"></i></button>
+               </div>
+            </div>
+
+            <!-- <div class="dishes"> -->
+              <div class="dish">
+                 <div class="dish-heart">
+                    <i class="fa-solid fa-heart"></i>
+                 </div>
+                 <img src="imgs/pizza.jpg" class="dish-image" alt="">
+     
+                 <h3 class="dish-title">
+                    Lorem Ipsum
+                 </h3>
+     
+                 <span class="dish-description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                 </span>
+                 <div class="dish-rate">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span>(+244)</span>
+                 </div>
+     
+                 <div class="dish-price">
+                    <h4>2000,00kz</h4>
+                    <button class="btn-default"><i class="fa-solid fa-basket-shopping"></i></button>
+                 </div>
+              </div>
+   
+           <!-- </div> -->
+   
+            <!-- <div class="dishes"> -->
+              <div class="dish">
+                 <div class="dish-heart">
+                    <i class="fa-solid fa-heart"></i>
+                 </div>
+                 <img src="imgs/feijoada.jpg" class="dish-image" alt="">
+     
+                 <h3 class="dish-title">
+                    Lorem Ipsum
+                 </h3>
+     
+                 <span class="dish-description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                 </span>
+                 <div class="dish-rate">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span>(+244)</span>
+                 </div>
+     
+                 <div class="dish-price">
+                    <h4>2000,00kz</h4>
+                    <button class="btn-default"><i class="fa-solid fa-basket-shopping"></i></button>
+                 </div>
+              </div>
+   
+           <!-- </div> -->
+   
+            <!-- <div class="dishes"> -->
+              <div class="dish">
+                 <div class="dish-heart">
+                    <i class="fa-solid fa-heart"></i>
+                 </div>
+                 <img src="imgs/fast.jpg" class="dish-image" alt="">
+     
+                 <h3 class="dish-title">
+                    Lorem Ipsum
+                 </h3>
+     
+                 <span class="dish-description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                 </span>
+                 <div class="dish-rate">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span>(+244)</span>
+                 </div>
+     
+                 <div class="dish-price">
+                    <h4>2000,00kz</h4>
+                    <button class="btn-default"><i class="fa-solid fa-basket-shopping"></i></button>
+                 </div>
+              </div>
+   
+           <!-- </div> -->
+         </div>
+
+      </section>
+
+      <section id="testmonials">
+         <img src="imgs/chefe.jpg" alt="Chefe de cozinha" id="testmonials_chefe">
+
+         <div id="testmonials_content">
+            <h2 class="section-title">
+               Depoimentos 
+            </h2>
+            <h3 class="section-subtitle">
+               O que os nosso clientes dizem sobre nós
+            </h3>
+
+            <div id="feedbacks">
+               <div class="feedback">
+                  <img src="imgs/clientes.jpg" alt="Avatar do cliente" class="feedback_avatar">
+
+                  <div class="feedback_content">
+                     <p>Fulano
+                        <span>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                        </span>
+                     </p>
+
+                     <p>
+                        "Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi nostrum expedita illo voluptates reprehenderit, incidunt, quia consectetur accusamus nulla sapiente aliquam fuga repellendus, impedit dolor molestiae laboriosam ipsa delectus dolorum."
+                     </p>
+                  </div>
+               </div>
+
+                <div class="feedback">
+                  <img src="imgs/clientes.jpg" alt="Avatar do cliente" class="feedback_avatar">
+
+                  <div class="feedback_content">
+                     <p>Fulano
+                        <span>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                           <i class="fa fa-solid fa-star"></i>
+                        </span>
+                     </p>
+
+                     <p>
+                        "Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi nostrum expedita illo voluptates reprehenderit, incidunt, quia consectetur accusamus nulla sapiente aliquam fuga repellendus, impedit dolor molestiae laboriosam ipsa delectus dolorum."
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <button class="btn-default">
+               Ver mais Avaliacoes
+            </button>
+      </section>
+   </main>
+
+   <footer>
+      <img src="imgs/wave.svg" alt="Onda decorativa no footer">
+
+      <div id="footer_items">
+         <span id="copyright">
+            &copy; 2025, Baptista Valeta 
+         </span>
+
+         <div class="social-media-buttons">
+            <a href="#">
+               <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="#">
+               <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+               <i class="fa-brands fa-facebook"></i>
+            </a>
+         </div>
+      </div>
+   </footer>
+
+</body>
+</html>
