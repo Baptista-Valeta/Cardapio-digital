@@ -10,16 +10,16 @@ $(document).ready(function() {
    const navItems = $('.nav-item'); // Pega todos os itens de navegação
 
    // Adiciona um evento de scroll na janela
-   $(window).on('scroll', function() {
-      const header = $('header');
+   $(window).on('scroll', () => {
+      const header = $('header'); // Seleciona o elemento header
       const scrollPosition = $(window).scrollTop() - header.outerHeight(); // Pega a posição do scroll ajustada pela altura do header
 
       let activeSectionsIndex = 0;
 
-      if (scrollPosition >= 1 ) {
-         header.css("box-shadow", "5px 1px 5px rgba(0, 0, 0, 0.1)");
+      if (scrollPosition <= 0) {
+         header.css("box-shadow", 'none'); // Adiciona funcionalidades css no javascript
       }else {
-         header.css("box-shadow", 'none');
+         header.css("box-shadow", "5px 1px 5px rgba(0, 0, 0, 0.1)"); // Adiciona sombra ao element header ao rolar a pagina
       }
 
       sections.each(function(index) {
