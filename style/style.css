@@ -25,6 +25,7 @@ html {
 
 body {
    background-color: #fff9ea;
+   overflow-x: hidden;
 }
 
 section {
