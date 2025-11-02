@@ -68,6 +68,8 @@
    filter: contrast(1.12) saturate(1.05) brightness(1);
    z-index: -1;
    cursor: pointer;
+   transition: all .3s;
+   scale: 0.7;
 }
 
 #banner img:hover {
